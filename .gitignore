@@ -1,0 +1,18 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Profiler and debug files
+gmon.out
+*.pdb
+
+# Generated runtime data files
+pessoas.txt
+*.dat
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
